@@ -1,4 +1,5 @@
-This is the example app used in [this blog post](https://locize.com/blog/angular-i18next/).
+This example app (Angular 12, angular-i18next 10) was written for a blog post that is no longer online. For current
+Angular versions, see the [angular-i18next repository](https://github.com/Romanchuk/angular-i18next).
 
 ---
 
