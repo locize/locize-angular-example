@@ -16,7 +16,7 @@ const locizeOptions = {
 const i18nextOptions = {
   debug: true,
   fallbackLng: 'en',
-  // saveMissing: true, // do not use the saveMissing functionality in production: https://docs.locize.com/guides-tips-and-tricks/going-production
+  // saveMissing: true, // do not use the saveMissing functionality in production: https://www.locize.com/docs/best-practices#3-savemissing-in-development-only
   backend: locizeOptions,
   locizeLastUsed: locizeOptions,
   interpolation: {
@@ -31,7 +31,7 @@ export function appInit(i18next: ITranslationService) {
       // sets a timestamp of last access on every translation segment on locize
       // -> safely remove the ones not being touched for weeks/months
       // https://github.com/locize/locize-lastused
-      // do not use the lastused functionality in production: https://docs.locize.com/guides-tips-and-tricks/going-production
+      // do not use the lastused functionality in production: https://www.locize.com/docs/best-practices#6-remove-unused-keys
       .use(LastUsed)
       // locize-editor
       // InContext Editor of locize
